@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Emelec — Taller 2</title>
+	<link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+	<h1>Club Sport Emelec</h1>
+
+	<div class="contenedor">
+		<!-- Menú lateral -->
+		<header>
+			<nav>
+				<ul>
+					<li><a href="#inicio">Inicio</a></li>
+					<li><a href="#plantilla">Plantilla y Palmarés</a></li>
+					<li><a href="#contacto">Contacto</a></li>
+					<li><a href="#acerca-de">Acerca de Emelec</a></li>
+				</ul>
+			</nav>
+		</header>
+
+		<!-- Contenido principal -->
+		<main>
+			<!-- INICIO -->
+			<section id="inicio">
+				<h2>Bienvenido</h2>
+				<p>
+					El <strong>Club Sport Emelec</strong>, fundado el <strong>28 de abril de 1929</strong> en Guayaquil,
+					es uno de los equipos más importantes del fútbol ecuatoriano. Sus colores tradicionales
+					son el <em>azul</em> y el <em>gris</em>, y es conocido como <strong>El Bombillo</strong>.
+				</p>
+				<p>
+					Su estadio es el <strong>George Capwell</strong>, escenario emblemático del fútbol nacional.
+					El clásico rival es Barcelona SC, con quien disputa el histórico <strong>Clásico del
+						Astillero</strong>.
+				</p>
+
+				<!-- Imagen 1: Estadio -->
+				<figure>
+					<img src="imagenes/capwell.jpg" alt="Estadio George Capwell"
+						style="width:100%; max-height:350px; object-fit:cover;">
+					<figcaption>Estadio George Capwell, casa de Emelec.</figcaption>
+				</figure>
+			</section>
+
+			<!-- PLANTILLA Y PALMARÉS -->
+			<section id="plantilla">
+				<h2>Plantilla y Palmarés</h2>
+				<p>
+					A lo largo de su historia, Emelec ha conquistado <strong>14 títulos nacionales</strong>.
+					Aquí un resumen de algunos campeonatos recientes:
+				</p>
+
+				<table>
+					<thead>
+						<tr>
+							<th>Año</th>
+							<th>Torneo</th>
+							<th>Director Técnico</th>
+						</tr>
+					</thead>
+					<tbody>
+						<tr>
+							<td>2013</td>
+							<td>Serie A de Ecuador</td>
+							<td>Gustavo Quinteros</td>
+						</tr>
+						<tr>
+							<td>2014</td>
+							<td>Serie A de Ecuador</td>
+							<td>Gustavo Quinteros</td>
+						</tr>
+						<tr>
+							<td>2015</td>
+							<td>Serie A de Ecuador</td>
+							<td>Omar De Felippe</td>
+						</tr>
+						<tr>
+							<td>2017</td>
+							<td>Serie A de Ecuador</td>
+							<td>Alfredo Arias</td>
+						</tr>
+					</tbody>
+				</table>
+
+				<h3>Figuras históricas</h3>
+				<ul>
+					<li>Carlos Alberto Raffo – Delantero histórico.</li>
+					<li>Ángel Mena – Ídolo reciente con proyección internacional.</li>
+					<li>Esteban Dreer – Arquero referente en títulos.</li>
+					<li>Pedro Quiñónez – Capitán y mediocampista emblemático.</li>
+				</ul>
+
+				<!-- Imagen 2: Escudo -->
+				<figure>
+					<img src="imagenes/escudo.jpg" alt="Escudo de Emelec"
+						style="width:200px; display:block; margin:auto;">
+					<figcaption>Escudo oficial de Emelec.</figcaption>
+				</figure>
+			</section>
+
+			<!-- CONTACTO -->
+			<section id="contacto">
+				<h2>Contacto</h2>
+				<p>Déjanos un mensaje como aficionado eléctrico:</p>
+
+				<form action="procesar.php" method="post">
+					<label for="nombre">Nombre:</label>
+					<input type="text" id="nombre" name="nombre" required>
+
+					<label for="email">Correo electrónico:</label>
+					<input type="email" id="email" name="email" required>
+
+					<label for="mensaje">Mensaje:</label>
+					<textarea id="mensaje" name="mensaje" rows="5" cols="30" required></textarea>
+
+					<button type="submit">Enviar</button>
+				</form>
+			</section>
+
+			<!-- ACERCA DE -->
+			<section id="acerca-de">
+				<h2>Acerca de Emelec</h2>
+				<ul>
+					<li><strong>Fundación:</strong> 28 de abril de 1929.</li>
+					<li><strong>Ciudad:</strong> Guayaquil, Ecuador.</li>
+					<li><strong>Colores:</strong> Azul y gris.</li>
+					<li><strong>Estadio:</strong> George Capwell.</li>
+					<li><strong>Apodos:</strong> El Bombillo, Eléctricos.</li>
+					<li><strong>Títulos nacionales:</strong> 14 campeonatos de Serie A.</li>
+				</ul>
+				<p>
+					Emelec es un símbolo de identidad guayaquileña, con gran trayectoria nacional
+					e internacional, reconocido por su estilo de juego y su hinchada.
+				</p>
+			</section>
+		</main>
+	</div>
+
+	<footer>
+		<p>&copy; 2025 Sitio web sobre Emelec — Franklin Aguilar</p>
+	</footer>
+</body>
+
+</html>
